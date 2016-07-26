@@ -1,0 +1,2 @@
+****Welcome to the python-chatbot wiki!
+Artificial Intelligence is still not that developed, Computers which can create their own decision are being born. So a movement from my side to step into the AI world. 
